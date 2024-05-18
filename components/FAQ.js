@@ -7,22 +7,21 @@ import { useRef, useState } from "react";
 
 const faqList = [
   {
-    question: "What do I get exactly?",
-    answer: <div className="space-y-2 leading-relaxed">Loreum Ipseum</div>,
+    question: "What is Resume curation?",
+    answer: <div className="space-y-2 leading-relaxed">Well, the jobs requirements are getting very niche these days and ATS are getting sohphesticated in weeding out the application that does not meet job requirements. To get pass the ATS screener, you need to curate your resume to mathc job description. </div>,
   },
   {
-    question: "Can I get a refund?",
+    question: "How to Curate resume with MyExpertiz?",
     answer: (
       <p>
-        Yes! You can request a refund within 7 days of your purchase. Reach out
-        by email.
+        First create a Master Resume that captures all your experience without any limitation of number of pages. Add all type of work experience you have. When you find your dream job, just copy paste the job description and click on curate resume. AI will curate the resume for you for that job description from your Master Resume only. 
       </p>
     ),
   },
   {
-    question: "I have another question",
+    question: "Does your AI halucianate and create experience on my resume that I do not have",
     answer: (
-      <div className="space-y-2 leading-relaxed">Cool, contact us by email</div>
+      <div className="space-y-2 leading-relaxed">No, we use your Master Resume only to generate curated resume. Basically, we score your experience bullet points to job description and then keep the best one for curated resume and remove that does not match. Your Master Resume is not impacted. It is best to keep a lot of the things on your Master Resume so that it matches best.</div>
     ),
   },
 ];
