@@ -12,16 +12,18 @@ import config from "@/config";
 // You are an excellent lawyer.
 
 // I need your help to write a simple privacy policy for my website. Here is some context:
-// - Website: https://shipfa.st
-// - Name: ShipFast
-// - Description: A JavaScript code boilerplate to help entrepreneurs launch their startups faster
-// - User data collected: name, email and payment information
+// - Website: https://myexpertiz.com
+// - Name: MyExpertiz
+// - Email: myexpertiz@example.com
+// - Description: A platform for job seekers to get their next job easily by creating curated resume and present expertise on professional forums
+// - User data collected: name, email, payment information, web cookies, IP address, browser type, device information, work history, education, skills, and certifications, etc., site interaction and information on forums interation
+// - Personal data collection: name, email, payment information, IP address, browser type, device information, work history, education, skills, and certifications, etc., site interaction and information on forums interation
 // - Non-personal data collection: web cookies
-// - Purpose of Data Collection: Order processing
-// - Data sharing: we do not share the data with any other parties
+// - Purpose of Data Collection: Order processing, create resume, and present expertise
+// - Data sharing: we may share the data with any other parties
 // - Children's Privacy: we do not collect any data from children
 // - Updates to the Privacy Policy: users will be updated by email
-// - Contact information: marc@shipfa.st
+// - Contact information: no-reply@myexpertiz.com
 
 // Please write a simple privacy policy for my site. Add the current date.  Do not add or explain your reasoning. Answer:
 
@@ -57,51 +59,65 @@ const PrivacyPolicy = () => {
           className="leading-relaxed whitespace-pre-wrap"
           style={{ fontFamily: "sans-serif" }}
         >
-          {`Last Updated: 2023-08-25
+          {`Effective Date: May, 18th 2024
 
-Thank you for visiting ShipFast ("we," "us," or "our"). This Privacy Policy outlines how we collect, use, and protect your personal and non-personal information when you use our website located at https://shipfa.st (the "Website").
+MyExpertiz ("us", "we", or "our") operates the website https://myexpertiz.com (the "Service").
 
-By accessing or using the Website, you agree to the terms of this Privacy Policy. If you do not agree with the practices described in this policy, please do not use the Website.
+This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service.
 
-1. Information We Collect
+Information We Collect
 
-1.1 Personal Data
+We collect several different types of information for various purposes to provide and improve our Service to you.
 
-We collect the following personal information from you:
+Personal Data
 
-Name: We collect your name to personalize your experience and communicate with you effectively.
-Email: We collect your email address to send you important information regarding your orders, updates, and communication.
-Payment Information: We collect payment details to process your orders securely. However, we do not store your payment information on our servers. Payments are processed by trusted third-party payment processors.
+While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you ("Personal Data"). Personally identifiable information may include, but is not limited to:
 
-1.2 Non-Personal Data
+Name
+Email address
+Payment information
+IP address
+Browser type
+Device information
+Work history
+Education
+Skills and certifications
+Site interaction and information on forums interaction
+Non-Personal Data
 
-We may use web cookies and similar technologies to collect non-personal information such as your IP address, browser type, device information, and browsing patterns. This information helps us to enhance your browsing experience, analyze trends, and improve our services.
+We may also collect information that is not personally identifiable ("Non-Personal Data"). Non-personal data may include, but is not limited to:
 
-2. Purpose of Data Collection
+Web cookies
+Use of Data
 
-We collect and use your personal data for the sole purpose of order processing. This includes processing your orders, sending order confirmations, providing customer support, and keeping you updated about the status of your orders.
+MyExpertiz uses the collected data for various purposes:
 
-3. Data Sharing
+To provide and maintain our Service
+To process orders
+To create resumes
+To present expertise
+To communicate with you
+To update you on our latest services and products
+To improve our Service
+Data Sharing
 
-We do not share your personal data with any third parties except as required for order processing (e.g., sharing your information with payment processors). We do not sell, trade, or rent your personal information to others.
+We may share your data with any other parties.
 
-4. Children's Privacy
+Children's Privacy
 
-ShipFast is not intended for children under the age of 13. We do not knowingly collect personal information from children. If you are a parent or guardian and believe that your child has provided us with personal information, please contact us at the email address provided below.
+Our Service does not address anyone under the age of 18 ("Children").
 
-5. Updates to the Privacy Policy
+We do not knowingly collect personally identifiable information from children under 18. If you are a parent or guardian and you are aware that your child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from children without verification of parental consent, we take steps to remove that information from our servers.
 
-We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. Any updates will be posted on this page, and we may notify you via email about significant changes.
+Updates to This Privacy Policy
 
-6. Contact Information
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-If you have any questions, concerns, or requests related to this Privacy Policy, you can contact us at:
+Contact Us
 
-Email: marc@shipfa.st
+If you have any questions about this Privacy Policy, please contact us at no-reply@myexpertiz.com.
 
-For all other inquiries, please visit our Contact Us page on the Website.
-
-By using ShipFast, you consent to the terms of this Privacy Policy.`}
+By using MyExpertiz, you consent to the terms of this Privacy Policy.`}
         </pre>
       </div>
     </main>
