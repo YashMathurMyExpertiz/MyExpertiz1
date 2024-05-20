@@ -28,9 +28,9 @@ const config = {
         // A friendly description of the plan, displayed on the pricing page. Tip: explain why this plan and not others
         description: "Curate your own resume manually",
         // The price you want to display, the one user will be charged on Stripe.
-        price: 1,
+        price: "Free",
         // If you have an anchor price (i.e. $29) that you want to display crossed out, put it here. Otherwise, leave it empty
-        priceAnchor: 5,
+        // priceAnchor: 5,
         features: [
           {
             name: "Create Master Resume",
